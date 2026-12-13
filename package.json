@@ -2,13 +2,9 @@
   "name": "ci-cd-practice",
   "version": "1.0.0",
   "description": "",
-  "main": "login.js",
+  "main": "sum.js",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
-    "lint": "eslint .",
-    "type-check": "tsc --noEmit"
+    "test": "jest"
   },
   "repository": {
     "type": "git",
@@ -22,9 +18,7 @@
     "url": "https://github.com/FaizanAhmadFazzu/ci-cd-practice/issues"
   },
   "homepage": "https://github.com/FaizanAhmadFazzu/ci-cd-practice#readme",
-  "dependencies": {
-    "eslint": "^10.17.0",
-    "lint": "^1.2.2",
-    "node": "^27.0.0-alpha.0.3.0"
+  "devDependencies": {
+    "jest": "^30.5.2"
   }
 }
