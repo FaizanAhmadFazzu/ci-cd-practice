@@ -23,6 +23,7 @@
   },
   "homepage": "https://github.com/FaizanAhmadFazzu/ci-cd-practice#readme",
   "dependencies": {
+    "eslint": "^10.17.0",
     "lint": "^1.2.2",
     "node": "^27.0.0-alpha.0.3.0"
   }
