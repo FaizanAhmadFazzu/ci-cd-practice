@@ -1,0 +1,25 @@
+{
+  "name": "ci-cd-practice",
+  "version": "1.0.0",
+  "description": "",
+  "main": "sum.js",
+  "scripts": {
+    "test": "jest",
+    "build": "echo 'Building the project...'"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/FaizanAhmadFazzu/ci-cd-practice.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/FaizanAhmadFazzu/ci-cd-practice/issues"
+  },
+  "homepage": "https://github.com/FaizanAhmadFazzu/ci-cd-practice#readme",
+  "devDependencies": {
+    "jest": "^30.5.2"
+  }
+}
